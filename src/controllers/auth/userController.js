@@ -385,7 +385,7 @@ const getUserById = async (req, res, next) => {
       atak: user.atak,
       gotra: user.gotra,
       chokla: user.chokla,
-      gaav: user.pskId,
+      gaav: user.gaav,
       bloodGroup: user.bloodGroup,
       presentStatusInKuwait: user.presentStatusInKuwait,
       kwtMobileNumber: user.kwtMobileNumber,
